@@ -2,9 +2,9 @@
 
 Computer science student at NTNU, specializing in artificial intelligence.
 
-CV, experience and contact info: **[henrikckran.com](https://henrikckran.com)**
+Experience and contact info: **[henrikckran.com](https://henrikckran.com)**
 
-- COO of [ReLU NTNU](https://github.com/ReLU-NTNU), a student organization that does machine learning projects for companies and research groups.
+COO of [ReLU NTNU](https://github.com/ReLU-NTNU), a student-led AI research and engineering organization.
 
 ### Projects
 
