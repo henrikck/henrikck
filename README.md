@@ -2,12 +2,9 @@
 
 Computer science student at NTNU, specializing in artificial intelligence.
 
-CV, experience and contact info: **[cv-nettside-ivory.vercel.app](https://cv-nettside-ivory.vercel.app)**
+CV, experience and contact info: **[henrikckran.com](https://henrikckran.com)**
 
-- Deputy leader of [ReLU NTNU](https://github.com/ReLU-NTNU), a student organization that does machine learning projects for companies and research groups.
-- Summer intern at Konnekt, where I built object detection and autonomous control for a large model railway.
-- Teaching assistant in TDT4109 (Python programming) and TTT4203 (analog and digital electronics).
-- I have competed internationally in wrestling for the Norwegian national team.
+- COO of [ReLU NTNU](https://github.com/ReLU-NTNU), a student organization that does machine learning projects for companies and research groups.
 
 ### Projects
 
